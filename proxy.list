@@ -10,7 +10,7 @@ DOMAIN,ant.design
 DOMAIN-SUFFIX,travis-ci.org
 DOMAIN-SUFFIX,yarnpkg.com
 DOMAIN-SUFFIX,genymotion.com
-DOMAIN-SUFFIX,github.com
+DOMAIN-KEYWORD,github
 DOMAIN,frontify.com
 DOMAIN-SUFFIX,tsdpm.org
 DOMAIN-SUFFIX,emu999.net
